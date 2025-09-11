@@ -1,0 +1,20 @@
+2025-09-08 19:05:10,606 - __main__ - INFO - Starting IMDb Movie Scraper for 2024 movies
+2025-09-08 19:05:10,609 - __main__ - INFO - Attempting to use Selenium scraper...
+2025-09-08 19:05:10,611 - WDM - INFO - ====== WebDriver manager ======
+2025-09-08 19:05:12,564 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:13,842 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:15,015 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:17,387 - WDM - INFO - WebDriver version 140.0.7339.80 selected
+2025-09-08 19:05:17,405 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 19:05:17,408 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 19:05:18,476 - WDM - INFO - Driver downloading response is 200
+2025-09-08 19:05:31,019 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:33,457 - WDM - INFO - Driver has been saved in cache [C:\Users\rajsa\.wdm\drivers\chromedriver\win64\140.0.7339.80]
+2025-09-08 19:05:37,244 - scraper.imdb_scraper - INFO - WebDriver initialized successfully
+2025-09-08 19:05:37,247 - __main__ - INFO - Selenium scraper initialized successfully
+2025-09-08 19:05:37,249 - __main__ - INFO - Beginning scraping process...
+2025-09-08 19:05:37,252 - __main__ - ERROR - An error occurred: 'IMDbScraper' object has no attribute 'scrape_2024_movies'
+2025-09-08 19:05:51,933 - WDM - INFO - ====== WebDriver manager ======
+2025-09-08 19:05:53,884 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:55,211 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 19:05:56,455 - WDM - INFO - Driver [C:\Users\rajsa\.wdm\drivers\chromedriver\win64\140.0.7339.80\chromedriver-win32/chromedriver.exe] found in cache
